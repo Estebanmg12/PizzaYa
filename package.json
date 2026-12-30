@@ -1,0 +1,9 @@
+{
+  "name": "pizzaya",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Menú y pedidos de PizzaYa en Resistencia",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
